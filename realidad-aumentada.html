@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Realidad aumentada | FIBRAÓPTICA EDUCA</title>
+    <link rel="stylesheet" href="estilos.css">
+
+    <style>
+        .modelo-3d {
+            width: 100%;
+            max-width: 950px;
+            margin: 25px auto;
+            overflow: hidden;
+            border-radius: 15px;
+            background: #111;
+        }
+
+        .modelo-3d iframe {
+            display: block;
+            width: 100%;
+            height: 520px;
+            border: none;
+        }
+
+        @media (max-width: 650px) {
+            .modelo-3d iframe {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+
+<body class="pagina-infografias">
+
+<header class="encabezado">
+    <div class="logo">
+        <h2>FIBRAÓPTICA EDUCA</h2>
+    </div>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="infografias.html">Infografías</a>
+        <a href="juegos.html">Juegos</a>
+        <a href="video.html">Video</a>
+        <a href="realidad-aumentada.html" class="activo">Realidad aumentada</a>
+    </nav>
+</header>
+
+<main class="galeria-infografias">
+
+    <section class="intro-infografias">
+        <span class="etiqueta-infografias">EXPLORA EN 3D</span>
+        <h1>Realidad <span>aumentada</span></h1>
+        <p>
+            Explora la estructura de un cable de fibra óptica
+            mediante un modelo tridimensional interactivo.
+        </p>
+    </section>
+
+    <section class="tarjeta-infografia">
+
+        <div class="texto-tarjeta">
+            <h2>🔬 Explora el cable de fibra óptica</h2>
+            <p>
+                Gira el modelo, acércalo y observa sus diferentes partes.
+            </p>
+        </div>
+
+        <div class="modelo-3d">
+            <iframe
+                title="Modelo 3D de fibra óptica"
+                src="https://sketchfab.com/models/5846bb46b44045b0881e5a6ed3704b8f/embed"
+                allow="autoplay; fullscreen; xr-spatial-tracking"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <p>
+            Modelo 3D: Test Fiber Optic, de SBETECH,
+            publicado en Sketchfab.
+        </p>
+
+    </section>
+
+    <a href="index.html" class="volver-inicio">
+        ← Volver al inicio
+    </a>
+
+</main>
+
+</body>
+</html>

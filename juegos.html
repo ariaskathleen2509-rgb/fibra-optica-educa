@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Juegos | FIBRAÓPTICA EDUCA</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <style>
+        .contenedor-juegos {
+            display: grid !important;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+            width: 100%;
+            align-items: stretch;
+        }
+
+        .contenedor-juegos .tarjeta-infografia {
+            width: 100%;
+            min-width: 0;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+        }
+
+        .contenedor-juegos iframe {
+            display: block;
+            width: 100%;
+            height: 500px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 750px) {
+            .contenedor-juegos {
+                grid-template-columns: 1fr !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="pagina-infografias">
+
+<header class="encabezado">
+    <div class="logo">
+        <h2>FIBRAÓPTICA EDUCA</h2>
+    </div>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="infografias.html">Infografías</a>
+        <a href="juegos.html">Juegos</a>
+    </nav>
+</header>
+
+<main class="galeria-infografias">
+
+    <section class="intro-infografias">
+        <span class="etiqueta-infografias">APRENDE JUGANDO</span>
+        <h1>Juegos <span>interactivos</span></h1>
+        <p>Diviértete y demuestra tus conocimientos sobre la fibra óptica.</p>
+    </section>
+
+    <div class="contenedor-juegos">
+
+        <!-- EDUCAPLAY -->
+        <section class="tarjeta-infografia">
+            <div class="texto-tarjeta">
+                <h2>🎮 Reto de la fibra óptica</h2>
+                <p>Demuestra tus conocimientos sobre la fibra óptica.</p>
+            </div>
+
+            <iframe
+                src="https://es.educaplay.com/juego/31685861-reto_de_la_fibra_optica.html"
+                height="500"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <!-- WORDWALL -->
+        <section class="tarjeta-infografia">
+            <div class="texto-tarjeta">
+                <h2>🧩 Atrapa la respuesta</h2>
+                <p>Relaciona cada concepto con su definición.</p>
+            </div>
+
+            <iframe
+                src="https://wordwall.net/es/embed/088f62e919644c3983c0106ea98384f8?themeId=66&templateId=3&fontStackId=0"
+                height="500"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+
+<!-- TERCER JUEGO: LEARNINGAPPS -->
+<section class="tarjeta-infografia">
+    <div class="texto-tarjeta">
+        <h2>🔎 Explora la fibra óptica</h2>
+        <p>
+            Encuentra las palabras relacionadas con
+            la fibra óptica y demuestra tus conocimientos.
+        </p>
+    </div>
+
+    <iframe
+        src="https://learningapps.org/watch?v=pxfi64ymn26"
+        width="100%"
+        height="500"
+        frameborder="0"
+        allowfullscreen>
+    </iframe>
+</section>
+
+
+    </div>
+
+    <a href="index.html" class="volver-inicio">
+        ← Volver al inicio
+    </a>
+
+</main>
+
+</body>
+</html>
